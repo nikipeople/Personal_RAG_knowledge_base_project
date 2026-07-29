@@ -1,0 +1,21 @@
+# 环境变量与密钥
+.env
+
+# IDE
+.idea/
+
+# FAISS 索引落盘
+faiss_store/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 系统
+.DS_Store
+Thumbs.db

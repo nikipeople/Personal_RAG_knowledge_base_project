@@ -1,0 +1,12 @@
+# 个人知识库 RAG 问答助手（本地 RAG + FAISS + DashScope）
+streamlit>=1.30.0
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-core>=0.2.0
+langchain-text-splitters>=0.2.0
+faiss-cpu>=1.7.4
+pypdf>=4.0.0
+pymupdf>=1.24.0
+python-docx>=1.1.0
+python-dotenv>=1.0.0
+dashscope>=1.20.0
