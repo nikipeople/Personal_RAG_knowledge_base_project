@@ -8,6 +8,7 @@
 [![DashScope](https://img.shields.io/badge/DashScope-阿里云-615CED?style=flat)](https://dashscope.aliyun.com)
 
 ---
+<img width="1911" height="850" alt="image" src="https://github.com/user-attachments/assets/6ea05448-daf4-4ccb-a3d5-c0450ab9272e" />
 
 ## 目录
 
@@ -18,8 +19,6 @@
 - [技术架构](#技术架构)
 - [技术难点](#技术难点)
 - [命令行工具](#命令行工具)
-- [FAQ](#faq)
-- [谁适合用](#谁适合用)
 
 ---
 
